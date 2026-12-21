@@ -1,0 +1,168 @@
+{
+  "accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "labels": [
+    "English",
+    "Urdu"
+  ],
+  "confusion_matrix": [
+    [
+      200,
+      0
+    ],
+    [
+      0,
+      200
+    ]
+  ],
+  "classification_report": {
+    "English": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    },
+    "Urdu": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 200.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 400.0
+    }
+  },
+  "distribution": {
+    "English": {
+      "Training": 800,
+      "Testing": 200
+    },
+    "Urdu": {
+      "Training": 800,
+      "Testing": 200
+    }
+  },
+  "sample_count": 2000,
+  "training_count": 1600,
+  "testing_count": 400,
+  "seed": 42,
+  "dataset_sha256": "58fb3f5b08360342343073aa06c9c883e97e9092b2bada31de22fc080238b884",
+  "manual_checks": [
+    {
+      "text": "The children were building a cardboard spaceship in the garage.",
+      "expected": "English",
+      "observed": "English",
+      "confidence": 1.0,
+      "warning": null,
+      "matched": true
+    },
+    {
+      "text": "Could you put the blue umbrella beside the front door?",
+      "expected": "English",
+      "observed": "English",
+      "confidence": 1.0,
+      "warning": null,
+      "matched": true
+    },
+    {
+      "text": "I heard thunder just before the lights went out.",
+      "expected": "English",
+      "observed": "English",
+      "confidence": 1.0,
+      "warning": null,
+      "matched": true
+    },
+    {
+      "text": "بچے بارش رکنے کے بعد میدان میں کھیلنے گئے۔",
+      "expected": "Urdu",
+      "observed": "Urdu",
+      "confidence": 1.0,
+      "warning": null,
+      "matched": true
+    },
+    {
+      "text": "کیا آپ کھڑکی کے پاس والی کرسی ادھر رکھ سکتے ہیں؟",
+      "expected": "Urdu",
+      "observed": "Urdu",
+      "confidence": 1.0,
+      "warning": null,
+      "matched": true
+    },
+    {
+      "text": "پرندے صبح سویرے چھت پر اتر آئے۔",
+      "expected": "Urdu",
+      "observed": "Urdu",
+      "confidence": 0.9999999999997868,
+      "warning": null,
+      "matched": true
+    },
+    {
+      "text": "Aap kal kahaan ja rahe hain?",
+      "expected": "Abstain",
+      "observed": "Abstain",
+      "confidence": null,
+      "warning": "This may be Roman Urdu. Please use Urdu script.",
+      "matched": true
+    },
+    {
+      "text": "We stayed home کیونکہ بارش ہو رہی تھی۔",
+      "expected": "Abstain",
+      "observed": "Abstain",
+      "confidence": null,
+      "warning": "The text mixes Latin and Arabic-script letters. Try one language at a time.",
+      "matched": true
+    },
+    {
+      "text": "Bonjour, je voudrais acheter du pain.",
+      "expected": "Abstain",
+      "observed": "Abstain",
+      "confidence": null,
+      "warning": "This text may include another Latin-script language. Try a sentence written entirely in English.",
+      "matched": true
+    },
+    {
+      "text": "الجو جميل في هذه المدينة اليوم.",
+      "expected": "Abstain",
+      "observed": "Abstain",
+      "confidence": null,
+      "warning": "This Arabic-script text has limited Urdu evidence. Try a longer sentence in standard Urdu.",
+      "matched": true
+    },
+    {
+      "text": "OK",
+      "expected": "Abstain",
+      "observed": "Abstain",
+      "confidence": null,
+      "warning": "This sample is too short. Try a complete sentence with at least five letters.",
+      "matched": true
+    },
+    {
+      "text": "Le concert commence at huit heures.",
+      "expected": "Abstain",
+      "observed": "Abstain",
+      "confidence": null,
+      "warning": "This text may include another Latin-script language. Try a sentence written entirely in English.",
+      "matched": true
+    },
+    {
+      "text": "Bright stars shimmer above silent mountains.",
+      "expected": "English",
+      "observed": "English",
+      "confidence": 1.0,
+      "warning": null,
+      "matched": true
+    }
+  ]
+}
